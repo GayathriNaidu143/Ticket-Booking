@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Tickets - Chev Cinema</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chev Cinema 🎬</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+    </nav>
+  </header><br><br>
+
+  <section class="booking">
+    <h2>Book Your Seats</h2>
+    <form action="confirmation.html" method="GET">
+      <label>Your Name</label>
+      <input type="text" required>
+
+      <label>Email Address</label>
+      <input type="email" required>
+
+      <label>Select Show Time</label>
+      <select required>
+        <option value="">Select</option>
+        <option>10:00 AM</option>
+        <option>1:00 PM</option>
+        <option>4:00 PM</option>
+        <option>7:00 PM</option>
+      </select>
+
+      <label>No. of Seats</label>
+      <input type="number" min="1" max="10" required>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Chev Cinema. All rights reserved.</p>
+  </footer>
+</body>
+</html>
